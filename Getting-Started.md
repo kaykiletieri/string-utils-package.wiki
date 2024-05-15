@@ -1,4 +1,3 @@
-# Getting Started
 ## Installation
 To start using Kayki.StringUtils in your C# projects, you can install it via NuGet Package Manager or .NET CLI.
 
