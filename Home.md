@@ -17,7 +17,9 @@ Kayki.StringUtils offers a variety of useful features, including:
 * URL
 * CPF (Cadastro de Pessoas Físicas) - Brazilian Individual Taxpayer Registry
 * CNPJ (Cadastro Nacional da Pessoa Jurídica) - Brazilian National Registry of Legal Entities
+* CEP (Código de Endereçamento Postal) - It is a numerical code used to identify specific geographic regions for mail delivery purposes.
 * Date
+* Password
 
 ## Why Use Kayki.StringUtils?
 
